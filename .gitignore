@@ -1,0 +1,16 @@
+# Never publish generated passwords or backups
+temp-passwords.csv
+*.bak
+GPOBackup/
+
+# Video files live on YouTube, not in Git
+*.mkv
+*.mp4
+*.mov
+*.mp3
+*.wav
+
+# Editor and OS clutter
+.vscode/
+Thumbs.db
+desktop.ini

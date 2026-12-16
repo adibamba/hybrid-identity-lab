@@ -1,0 +1,57 @@
+# Hybrid Identity Lab
+
+A home lab where I build a small company's IT the way real organisations run it: Active Directory automated with PowerShell, Group Policy as code, and a hybrid connection to Microsoft 365 with Microsoft Entra Connect. Built and documented by **Abdoulie A. Jallow** for **CloudFix**, with a video for every step.
+
+![Architecture](docs/architecture.png)
+
+## Video series
+
+| Episode | Topic | Video | Files |
+| --- | --- | --- | --- |
+| 1 | Building a company in Active Directory with PowerShell | _coming soon_ | [scripts](scripts/) · [notes](docs/ep1-ad-powershell.md) |
+| 2 | Group Policy as code | _coming soon_ | |
+| 3 | Connecting on-prem Active Directory to Microsoft 365 | _coming soon_ | |
+| 4 | Hybrid join and Intune enrolment through Group Policy | _coming soon_ | |
+| 5 | Joiner, mover, leaver automation | _planned_ | |
+
+## Lab at a glance
+
+- **VirtualBox** on one desktop PC: Windows Server 2025 domain controller (`cloud.lab`), Windows 11 client, firewall, and a separate Kali attack LAN for security testing
+- **Network** 10.0.1.0/24 for the company, 10.0.3.0/24 for the attack LAN
+- **Fictional company** CloudFix Tech: 12 users in Finance, HR, IT and Sales
+- Full details: [docs/lab-design.md](docs/lab-design.md)
+
+## What this lab demonstrates
+
+- OU design and the AGDLP group model, created idempotently from a CSV with PowerShell (Episode 1)
+- _More with each episode: Group Policy, Windows LAPS, Entra Connect Sync, hybrid join_
+
+## Repository layout
+
+```text
+docs/        lab design, episode notes, architecture diagram, screenshots
+scripts/     PowerShell scripts, numbered in the order you run them
+data/        input files (fictional users)
+```
+
+## Run it yourself
+
+1. A Windows Server domain controller in a **test** lab (never production)
+2. Copy `scripts/` and `data/` to `C:\Lab` on the DC
+3. Run the scripts in number order in PowerShell **as administrator**
+
+Step-by-step instructions are in each episode's notes, starting with [Episode 1](docs/ep1-ad-powershell.md).
+
+## Lessons learned
+
+- A single value in PowerShell is not an array: `@( )` around a pipeline result prevented a broken distinguished name (`OU=_CloudFixDC=cloud,DC=lab`).
+- Admin rights on a domain controller only apply in an elevated PowerShell window.
+- Rename domain-joined computers with domain credentials, or the trust relationship breaks.
+
+## Limits
+
+One domain controller (with Entra Connect and AD Certificate Services on it), a lab tenant sign-in suffix, fictional users. In production, Entra Connect and the certification authority would run on their own servers.
+
+## License
+
+[MIT](LICENSE)
