@@ -2,7 +2,7 @@
 
 ![Thumbnail](screenshots/ep1/thumbnail.png)
 
-**Video:** _YouTube link coming soon_
+**Video:** [Watch on YouTube](https://youtu.be/VkaX9p2e6pM)
 
 Creating users by clicking through Active Directory Users and Computers is slow and full of mistakes. In this episode I build the whole CloudFix Tech structure (OUs, security groups and users) from a CSV file with two PowerShell scripts, then add a new hire with one line.
 

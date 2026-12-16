@@ -8,7 +8,7 @@ A home lab where I build a small company's IT the way real organisations run it:
 
 | Episode | Topic | Video | Files |
 | --- | --- | --- | --- |
-| 1 | Building a company in Active Directory with PowerShell | _coming soon_ | [scripts](scripts/) · [notes](docs/ep1-ad-powershell.md) |
+| 1 | Building a company in Active Directory with PowerShell | [YouTube](https://youtu.be/VkaX9p2e6pM) | [scripts](scripts/) · [notes](docs/ep1-ad-powershell.md) |
 | 2 | Group Policy as code | _coming soon_ | |
 | 3 | Connecting on-prem Active Directory to Microsoft 365 | _coming soon_ | |
 | 4 | Hybrid join and Intune enrolment through Group Policy | _coming soon_ | |
