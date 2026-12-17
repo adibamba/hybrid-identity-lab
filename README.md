@@ -10,7 +10,7 @@ A home lab where I build a small company's IT the way real organisations run it:
 | --- | --- | --- | --- |
 | 1 | Building a company in Active Directory with PowerShell | [YouTube](https://youtu.be/VkaX9p2e6pM) | [scripts](scripts/) · [notes](docs/ep1-ad-powershell.md) |
 | 2 | Group Policy by hand and as code | [YouTube](https://youtu.be/fRtsKhVxXOs) | [script](scripts/03-New-CloudFixGPOs.ps1) · [notes](docs/ep2-group-policy.md) |
-| 3 | Connecting on-prem Active Directory to Microsoft 365 | _coming soon_ | |
+| 3 | Connecting on-prem Active Directory to Microsoft 365 | [YouTube](https://youtu.be/mX-y1OzuhWI) | [notes](docs/ep3-entra-connect.md) |
 | 4 | Hybrid join and Intune enrolment through Group Policy | _coming soon_ | |
 | 5 | Joiner, mover, leaver automation | _planned_ | |
 
@@ -25,7 +25,8 @@ A home lab where I build a small company's IT the way real organisations run it:
 
 - OU design and the AGDLP group model, created idempotently from a CSV with PowerShell (Episode 1)
 - Group Policy built by hand and as code: Central Store, OU-targeted restrictions, a computer security baseline, a fine-grained admin password policy and drive maps with item-level targeting (Episode 2)
-- _More with each episode: Windows LAPS, Entra Connect Sync, hybrid join_
+- Hybrid identity with Microsoft Entra Connect Sync: password hash sync, OU filtering, a verified UPN suffix and on-demand sync from PowerShell (Episode 3)
+- _More with each episode: hybrid join, Intune, Windows LAPS_
 
 ## Repository layout
 
